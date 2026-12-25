@@ -1,3 +1,5 @@
+> **This paper has moved** to https://github.com/Ruwad-io/papers/tree/main/effective-bautin. This repository is kept as a read-only archive.
+
 # An effective Bautin theorem: an explicit radius for the local cyclicity of quadratic foci
 
 **Sameh Mohamed** — Ruwad, Paris, France — abonur@ruwad.io
